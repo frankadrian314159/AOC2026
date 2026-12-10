@@ -1,0 +1,10 @@
+File ::= (Button <Whitespace>)*;
+<Button> ::= <"["> ButtonText <"]">;
+<ButtonText> ::= Number | Mult | Div | Replace | Oct | Bksp;
+Number ::= #"[0-9]+";
+Mult ::= <"*"> Number;
+Div ::= <"/"> Number;
+Replace ::= Number <"->"> Number;
+Oct ::= <"oct">;
+Bksp ::= <"bksp">;
+Whitespace ::= #"\s*";

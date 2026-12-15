@@ -155,5 +155,5 @@
   ;(is (= 21505 (day5-1 "resources/input.txt")))
   ;(is (= 9 (press-button (str 0) {:op append-to-accumulator, :oprnds ["9"]})))
   ;(is (= 35332647 (day5-2 "resources/test1.txt" #{0} '(0))))
-  (is (= 1 (day5-2 "resources/input.txt" #{0} '(0))))
+  (is (= 39105514 (day5-2 "resources/input.txt" #{0} '(0))))
   )

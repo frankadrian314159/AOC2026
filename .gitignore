@@ -1,0 +1,8 @@
+.calva/*
+.clj-kondo/*
+.lsp/*
+Day*/.calva/*
+Day*/.clj-kondo/*
+Day*/.lsp/*
+Day*/.cpcache/*
+Day*/.nrepl-port

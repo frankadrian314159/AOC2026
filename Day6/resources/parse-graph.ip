@@ -1,0 +1,6 @@
+<Instructions> ::= Edges (<EOL> Edges)* <EOL?>;
+Edges::= Node <"-"> Nodes;
+<Nodes> ::= Node (<","> Node)*;
+<Node> ::= Number;
+<Number> ::= #"[0-9]+";
+<EOL> ::= #"\r?\n";

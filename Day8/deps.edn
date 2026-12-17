@@ -1,0 +1,8 @@
+{:paths ["src" "test" "resources"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.7"}
+        metosin/malli {:mvn/version "0.16.4"}
+        org.clojure/test.check {:mvn/version "1.1.1"}
+        org.clojure/math.combinatorics {:mvn/version "0.3.0"}
+        instaparse/instaparse {:mvn/version "1.5.0"}}
+ :aliases
+ {:run {}}}

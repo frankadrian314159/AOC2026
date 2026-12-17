@@ -1,9 +1,9 @@
 (ns day7
   (:require [clojure.java.io :as io]
-            [clojure.math :as math]
+            ;[clojure.math :as math]
             ;[clojure.math.combinatorics :as comb]
-            [clojure.set :as set]
-            [clojure.string :as s]
+            ;[clojure.set :as set]
+            ;[clojure.string :as s]
             [clojure.test :refer [deftest is]]
             [instaparse.core :as insta]))
 

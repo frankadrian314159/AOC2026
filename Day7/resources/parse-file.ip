@@ -1,0 +1,10 @@
+<File> ::= Stmt (Whitespace? <EOL>+ Stmt)* Whitespace? <EOL>*;
+<Stmt> ::= AtStmt | BetweenStmt | FromStmt;
+AtStmt ::= Name Whitespace+ <"is"> Whitespace+ <"at"> Whitespace+ Coords;
+BetweenStmt ::= Name Whitespace+ <"is"> Whitespace+ <"between"> Whitespace+ Name Whitespace+ <"and"> Whitespace+ Name;
+FromStmt ::= Name Whitespace+ <"is"> Whitespace+ Coords Whitespace+ <"from"> Whitespace+ Name;
+Coords ::= Number Whitespace? <","> Whitespace? Number;
+<Number> ::= #"[+-]?[0-9]+";
+<Name> ::= #"[A-Z]+";
+<Whitespace> ::= <#"[ \t]+">;
+<EOL> ::= #"\r?\n";

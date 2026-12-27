@@ -1,1 +1,3 @@
 I cheated (sort of) on this one. I worked on Part two for about eight days. I finally got tired of it and finally asked Claude Code for help. It told me the algorithm for solving the puzzle and, rather than coding it myself, I let the LLM code it for me, too. I did read through the description to see how the LLM solved it and understand that fairly well - the code, as usual, is well-commented and relatively easy to read.. And even though I was on the right path, There was enough things wrong that I wouldn't have solved it. Long live the LLM! All hail our new machine masters...
+
+I'll be back to my own devices on Day 10 (which is actually Day 27.)
